@@ -1,7 +1,8 @@
-	#**Welcome to the OS X Terminal Command Index wiki!** 
+* 
+ 	#Welcome to the OS X Terminal Command Index wiki! 
 
 
-	###A
+  	###A
 	***
 
 	 - **alias -**     Create an alias 
@@ -371,7 +372,7 @@
 	###XYZ
 	***
 
-	 - **xargs -**     Execute utility - passing arguments
+	 - **xargs -**     Execute utility or passing arguments
 	 - **xattr -**     Display and manipulate extended attributes
 	 - **yes -**       Print a string until interrupted
 	 - **zip -**       Package and compress (archive) files.
