@@ -1,4 +1,4 @@
-##	All 2501 Possible Terminal Commands
+##	All 2501 Possible OS X Terminal Commands
 ***
 
 # a
