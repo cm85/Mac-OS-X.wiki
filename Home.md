@@ -1,4 +1,4 @@
-##**Welcome to the Mac-OS-X-Cheat-Sheets wiki!**
+##**Welcome to the Mac-OS-X-Cheat-Sheets Wiki!**
 
 
 ***
