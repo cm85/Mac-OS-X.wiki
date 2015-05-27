@@ -11,5 +11,5 @@
 ***
 
 > 
-[© Carlo's GitHub Website](http://cm85.github.io/Mac-OS-X/)
+[© CM85 GitHub Website](http://cm85.github.io/Mac-OS-X/)
 > 
