@@ -9,7 +9,3 @@
 ***
 ![Welcome Terminal](https://dl.dropboxusercontent.com/u/200015521/Pictures/Terminal%20Welcome.png)
 ***
-
-> 
-[© CM85 GitHub Website](http://cm85.github.io/Mac-OS-X/)
-> 
